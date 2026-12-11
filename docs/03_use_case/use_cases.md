@@ -1,4 +1,28 @@
-# Use Cases: Student Finance Manager
+# Use Cases: Finance Manager
+
+![Use case diagram](use_case_diagram.png)
+
+**Aktor:** Individu yang mencatat keuangannya.
+Semua use case berjalan lewat menu CLI. Input yang salah tidak boleh membuat aplikasi crash.
+
+## Pemetaan Use Case ke Requirement
+
+| Use Case | Nama | Requirement |
+|----------|------|-------------|
+| UC1 | Lihat Dashboard | FR-001, FR-002, FR-003 |
+| UC2 | Tambah Transaksi | FR-004, FR-008 |
+| UC3 | Lihat Semua Transaksi | FR-005 |
+| UC4 | Ubah Transaksi | FR-006, FR-008 |
+| UC5 | Hapus Transaksi | FR-006 |
+| UC6 | Cari dan Filter Transaksi | FR-007 |
+| UC7 | Laporan Periode Tertentu | FR-009, FR-012 |
+| UC8 | Ringkasan Keuangan Bulanan | FR-010 |
+| UC9 | Rincian Pengeluaran per Kategori | FR-011 |
+| UC10 | Navigasi Menu dan Keluar | FR-013, FR-014 |
+
+Semua use case juga berkaitan dengan NFR-002 (data tersimpan di CSV dan tetap ada setelah aplikasi dijalankan ulang) dan NFR-003 (menu dan instruksi jelas).
+
+---
 
 ## UC1: Lihat Dashboard
 - **Aktor:** Pengguna
