@@ -58,8 +58,8 @@ Plan  ->  Requirements  ->  Use Case  ->  Design  ->  Code  ->  Test  ->  Presen
 
 | Anggota | Tugas utama |
 |---------|-------------|
-| Yusuf Abdulloh - 003 | Requirements, desain menu dan input, code (tambah, lihat, cari/filter, dashboard), testing fitur Anggota Nata |
-| Muhammad Tanaya Girinata - 005 | Use case, desain format CSV dan struktur modul, code (ubah, hapus, laporan, simpan dan muat CSV), testing fitur Anggota Yusuf |
+| Yusuf Abdulloh - 003 | Requirements, use case, code (tambah, lihat, cari/filter, dashboard), testing fitur Anggota Nata |
+| Muhammad Tanaya Girinata - 005 | desain menu dan struktur modul, code (ubah, hapus, laporan, simpan dan muat CSV), testing fitur Anggota Yusuf |
 
 ---
 
