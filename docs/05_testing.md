@@ -12,6 +12,31 @@ id,date,type,category,amount,description
 ```
 Kolom Input menandai test yang memakai data standar atau dimulai tanpa data (tanpa file CSV).
 
+
+## Cakupan Requirement
+ 
+| Requirement | Test | 
+|-------------|------|
+| FR-001 | T06, T08 |
+| FR-002 | T06, T08 |
+| FR-003 | T07 |
+| FR-004 | T09, T10 |
+| FR-005 | T11 |
+| FR-006 | T12, T13, T14, T15 |
+| FR-007 | T16, T17 |
+| FR-008 | T09, T10 |
+| FR-009 | T18 |
+| FR-010 | T20 |
+| FR-011 | T21 |
+| FR-012 | T18, T19 |
+| FR-013 | T02, T03 |
+| FR-014 | T04, T05 |
+| NFR-001 | T23 |
+| NFR-002 | T22 |
+| NFR-003 | T24 |
+| NFR-004 | T25 |
+| NFR-005 | T01 |
+
 ## Test Case
 | ID | Req. | Input | Expected | Actual | Result |
 |----|------|-------|----------|--------|--------|
