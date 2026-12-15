@@ -108,3 +108,23 @@ int parse_digits(const char *s, long long *out)
     *out = v;
     return 1;
 }
+
+/* Format angka menjadi Rupiah, contoh: 1500000 -> "Rp 1.500.000" */
+void format_rupiah(long long value, char *out, size_t size)
+{
+    char digits[32];
+    char grouped[48];
+    size_t len, i, j = 0;
+    unsigned long long v = value < 0 ? -(unsigned long long)value
+                                     : (unsigned long long)value;
+
+    snprintf(digits, sizeof digits, "%llu", v);
+    len = strlen(digits);
+    for (i = 0; i < len; i++) {
+        if (i > 0 && (len - i) % 3 == 0)
+            grouped[j++] = '.';
+        grouped[j++] = digits[i];
+    }
+    grouped[j] = '\0';
+    snprintf(out, size, "%sRp %s", value < 0 ? "-" : "", grouped);
+}

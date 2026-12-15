@@ -10,5 +10,6 @@ void trim(char *s);
 void sanitize_text(char *s, size_t max_chars);
 int str_ieq(const char *a, const char *b);
 int parse_digits(const char *s, long long *out);
+void format_rupiah(long long value, char *out, size_t size);
 
 #endif
