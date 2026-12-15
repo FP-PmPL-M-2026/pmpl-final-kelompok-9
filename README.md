@@ -14,21 +14,45 @@ Aplikasi pengelola keuangan mahasiswa berbasis CLI, ditulis dalam bahasa C. Data
 - Laporan periode, ringkasan bulanan, dan rincian pengeluaran per kategori
 
 ## Cara Menjalankan
-Butuh `gcc` (Linux, atau MinGW di Windows) dan `make`.
+
+### 1. Persiapan
+Pastikan `gcc` sudah terpasang. Cek dengan perintah `gcc --version`.
+
+- **Windows:** pasang [MSYS2](https://www.msys2.org/), buka terminal "MSYS2 UCRT64", lalu jalankan `pacman -S mingw-w64-ucrt-x86_64-gcc`. Tambahkan `C:\msys64\ucrt64\bin` ke PATH.
+- **Linux (Ubuntu/Debian):** `sudo apt install build-essential`
+- **macOS:** `xcode-select --install`
+
+### 2. Masuk ke folder `src`
+Buka terminal di folder repositori ini (hasil clone atau ekstrak zip), lalu jalankan:
 
 ```
 cd src
+```
+
+### 3. Kompilasi dan jalankan
+
+**Windows (CMD/PowerShell):**
+
+```
+gcc -std=c99 -Wall -Wextra -o finance.exe main.c ui.c transaction.c storage.c report.c utils.c
+.\finance.exe
+```
+
+**Linux/macOS:**
+
+```
 make
 ./finance
 ```
 
-Di Windows jalankan `finance.exe`. Tanpa `make`, kompilasi manual:
+Tanpa `make`, kompilasi manual:
 
 ```
 gcc -std=c99 -Wall -Wextra -o finance main.c ui.c transaction.c storage.c report.c utils.c
 ```
 
-Data disimpan di `transactions.csv` pada folder tempat aplikasi dijalankan. File dibuat otomatis saat transaksi pertama ditambahkan. Jalankan aplikasi dari folder yang sama agar data yang sama terbaca.
+### Catatan
+Data disimpan di `transactions.csv` pada folder tempat aplikasi dijalankan. File dibuat otomatis saat transaksi pertama ditambahkan. Jalankan aplikasi dari folder `src` agar data yang sama terbaca.
 
 ## Contoh Penggunaan
 Ketik nomor menu lalu Enter. Tanggal memakai format `DD-MM-YYYY`, jumlah berupa angka bulat dalam Rupiah, dan kategori dipilih dengan nomor. Input yang salah menampilkan pesan dan aplikasi tidak crash.
@@ -40,6 +64,14 @@ Ketik nomor menu lalu Enter. Tanggal memakai format `DD-MM-YYYY`, jumlah berupa 
 3. Laporan Keuangan
 0. Keluar
 Pilih menu: 2
+
+--- KELOLA TRANSAKSI ---
+1. Tambah Transaksi
+2. Daftar Transaksi
+3. Ubah Transaksi
+4. Hapus Transaksi
+5. Cari / Filter Transaksi
+0. Kembali
 Pilih menu: 1
 Jenis (1 = Pemasukan, 2 = Pengeluaran): 2
 Tanggal (DD-MM-YYYY): 02-12-2026
