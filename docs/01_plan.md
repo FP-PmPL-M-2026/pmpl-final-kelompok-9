@@ -65,14 +65,14 @@ Plan  ->  Requirements  ->  Use Case  ->  Design  ->  Code  ->  Test  ->  Presen
 
 ## Jadwal (8 Hari)
 
-| Hari | Tahap | Output |
-|:----:|-------|--------|
-| 1 | Plan | `docs/01_plan.md` |
-| 2-3 | Requirements, Use Case | `docs/02_requirements.md`, `docs/03_use_case/` |
-| 4 | Design | `docs/04_design.md` |
-| 5-6 | Code | `src/` (modul `main`, `ui`, `transaction`, `storage`, `report`, `utils`), `README.md` |
-| 7 | Test dan perbaikan bug | `docs/05_testing.md` |
-| 8 | Slide dan persiapan presentasi | `docs/slides.pdf` |
+| Hari | Tahap | Output | Status |
+|:----:|-------|--------|:------:|
+| 1 | Plan | `docs/01_plan.md` | ✅ |
+| 2-3 | Requirements, Use Case | `docs/02_requirements.md`, `docs/03_use_case/` | ✅ |
+| 4 | Design | `docs/04_design.md` | ✅ |
+| 5-6 | Code | `src/` (modul `main`, `ui`, `transaction`, `storage`, `report`, `utils`) | ✅ |
+| 7 | Test dan perbaikan bug | `docs/05_testing.md` | ✅ |
+| 8 | Slide dan persiapan presentasi | `docs/slides.pdf`, `README.md`, `.gitignore` |
 
 ---
 
